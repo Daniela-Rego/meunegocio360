@@ -1,0 +1,4 @@
+# Define o Base directory do frontend (README, seção 7.2).
+# O Netlify relê a configuração em meunegocio360-js/netlify.toml (build, publish e redirects).
+[build]
+  base = "meunegocio360-js"
