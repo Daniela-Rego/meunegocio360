@@ -1,16 +1,13 @@
 [build]
-  # Instala as dependências (package-lock.json) antes do build
-  command = "npm ci && npm run build"
+  command = "npm run build"
   publish = "dist"
 
-# Repasse da API para o backend: o navegador continua falando com a mesma origem (RNF-103).
-# Descomente e substitua <seu-servico> pelo endereço do backend publicado no Render.
-# Esta regra precisa ficar ANTES do fallback da SPA.
-# [[redirects]]
-#   from = "/api/*"
-#   to = "https://<seu-servico>.onrender.com/api/:splat"
-#   status = 200
-#   force = true
+# Repasse da API para o backend: o navegador continua falando com a mesma origem
+[[redirects]]
+  from = "/api/*"
+  to = "https://meunegocio360-862c.onrender.com/api/:splat"
+  status = 200
+  force = true
 
 # Fallback das rotas da SPA
 [[redirects]]
